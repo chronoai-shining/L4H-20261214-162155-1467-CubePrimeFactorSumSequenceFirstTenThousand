@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "08270577187edbf2330fd4b83219e099651af35ad016e8b095d9d937ca9c9e3a",
-      "source": {
-        "revision": "4ee0ec1639a7f507f0ebb6c87175f7fb03e958ab",
-        "path": "README.md",
-        "sha256": "7c1029d13ca4dc6ce14e2c685531d8a549bc96af2c8854142db4cbf5fc3621f8",
-        "authors": [
-          "Robert Israel"
-        ],
-        "locator": "Robert Israel supplementary table, line 7",
-        "prior_credit": "Robert Israel computed the supplementary table for The On-Line Encyclopedia of Integer Sequences A367950. Giorgos Kalogeropoulos and Éric Angelini introduced the sequence. The numeric table retains its original license from the OEIS Foundation."
-      },
       "reading": {
         "en": {
           "statement": "For every infinite sequence of positive integers starting at 1 in which each next term is the least unused positive integer such that the distinct prime factors of the sum of the two adjacent terms add up to a perfect cube, the first 10,000 terms agree in order with all 10,000 rows of Robert Israel’s table for OEIS A367950.",
@@ -35,7 +23,43 @@
           "title": "不同素因子和为立方数的序列的前一万项",
           "value": "这一有限目标把最小选取规则与完整的一万行参考表对应，并明确首末两行的下标。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Source row one has Lean index zero. Source row ten thousand has Lean index nine thousand nine hundred ninety-nine.",
+        "correspondence": {
+          "conclusion": "For every infinite sequence of positive integers starting at 1 in which each next term is the least unused positive integer such that the distinct prime factors of the sum of the two adjacent terms add up to a perfect cube, the first 10,000 terms agree in order with all 10,000 rows of Robert Israel’s table for OEIS A367950.",
+          "correspondence": "The standalone target contains every value transcribed in row order and requires pointwise equality with the greedy sequence at each of the ten thousand indices.",
+          "definitions": "At each index, the next term is the least positive unused integer for which the sum of distinct prime factors of the two-term sum is a cube.",
+          "hypotheses": "Start at one. At each step choose the least unused positive integer that makes the sum of distinct prime factors of the sum of adjacent terms a cube.",
+          "reviewer": "site-review-XO53AbVIjQjZ1AXPjvB-VTZnLOag9ZKWtnu5dHHN5bQ",
+          "scope": "Robert Israel supplementary table, line 7",
+          "source_statement": "Table of n, a(n) for n = 1..10000"
+        },
+        "dependencies": "Mathlib supplies finite prime support and least elements. The file includes the exact supplementary values, grouped in consecutive blocks of one hundred rows.",
+        "domains": "Natural numbers, with the index zero representing the first source term.",
+        "evidence": {
+          "audit_sha256": "8e12ec06837c1809057de40b699177abc5320d29be50f756f341b9dea6951b60",
+          "owner_pull_request": 1,
+          "proposal_sha256": "feb1d8c21110efb5e6a21ddf56013b7797eb1b66994a615bfe4c55c6f6902b41"
+        },
+        "nonvacuity": "The first admissible successor is fourteen. The sequence exists because sums of the form five times a positive power of three provide arbitrarily large admissible neighbors.",
+        "preparer": "site-publication-4ee0ec1639a7f507f0ebb6c87175f7fb03e958ab",
+        "reviewer": "site-review-XO53AbVIjQjZ1AXPjvB-VTZnLOag9ZKWtnu5dHHN5bQ",
+        "source_sha256": "7c1029d13ca4dc6ce14e2c685531d8a549bc96af2c8854142db4cbf5fc3621f8",
+        "target_digest": "08270577187edbf2330fd4b83219e099651af35ad016e8b095d9d937ca9c9e3a"
+      },
+      "source": {
+        "authors": [
+          "Robert Israel"
+        ],
+        "locator": "Robert Israel supplementary table, line 7",
+        "path": "README.md",
+        "prior_credit": "Robert Israel computed the supplementary table for The On-Line Encyclopedia of Integer Sequences A367950. Giorgos Kalogeropoulos and Éric Angelini introduced the sequence. The numeric table retains its original license from the OEIS Foundation.",
+        "revision": "4ee0ec1639a7f507f0ebb6c87175f7fb03e958ab",
+        "sha256": "7c1029d13ca4dc6ce14e2c685531d8a549bc96af2c8854142db4cbf5fc3621f8"
+      },
+      "state": "ready",
+      "target_digest": "08270577187edbf2330fd4b83219e099651af35ad016e8b095d9d937ca9c9e3a"
     }
   }
 }
