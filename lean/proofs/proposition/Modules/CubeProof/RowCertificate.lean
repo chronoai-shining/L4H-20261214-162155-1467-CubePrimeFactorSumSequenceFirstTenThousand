@@ -1,7 +1,3 @@
-import CubeProof.SliceCheck0
-import CubeProof.SliceCheck1
-import CubeProof.SliceCheck2
-import CubeProof.SliceCheck3
 import CubeProof.SliceCheck4
 
 namespace CubeProof

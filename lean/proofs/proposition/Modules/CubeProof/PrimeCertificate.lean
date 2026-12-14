@@ -1,9 +1,3 @@
-import CubeProof.PrimeCheck0
-import CubeProof.PrimeCheck1
-import CubeProof.PrimeCheck2
-import CubeProof.PrimeCheck3
-import CubeProof.PrimeCheck4
-import CubeProof.PrimeCheck5
 import CubeProof.PrimeCheck6
 
 namespace CubeProof

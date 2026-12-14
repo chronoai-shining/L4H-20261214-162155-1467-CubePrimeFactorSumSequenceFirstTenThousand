@@ -1,4 +1,4 @@
-import CubeProof.SliceCheck
+import CubeProof.SliceCheck1
 
 namespace CubeProof
 

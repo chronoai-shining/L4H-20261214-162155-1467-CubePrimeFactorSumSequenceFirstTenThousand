@@ -1,4 +1,4 @@
-import CubeProof.PrimeMask
+import CubeProof.PrimeCheck3
 
 namespace CubeProof
 
