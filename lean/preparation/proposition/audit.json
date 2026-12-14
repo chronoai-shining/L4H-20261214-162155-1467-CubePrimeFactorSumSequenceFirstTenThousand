@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Index zero selects one and index 9999 selects 9664. The verified length makes fallback zero unreachable.",
+      "clause": "source-claim",
+      "conclusion": "The length conjunct and pointwise equalities pin every archived value in the original order.",
+      "definitions": "The finite prime support counts each prime divisor once. An existential natural cube root tests its sum after adding the adjacent terms.",
+      "dependencies": "List flattening and optional indexing preserve the checked numeric rows. The greedy relation uses finite prime support and natural order.",
+      "hypotheses": "The initial value is one. Least membership requires positivity and comparison against every unused admissible successor, excluding all earlier terms through the current index.",
+      "nonvacuity": "Five times any positive power of three has prime sum eight. Subtracting the current term yields arbitrarily large unused admissible neighbors, so least choices continue indefinitely.",
+      "quantifiers": "For each natural sequence meeting the rule the equality ranges over all ten thousand finite indices.",
+      "scope_and_credit": "The supplementary computation is credited separately from the sequence definition and the share-alike license is retained.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "feb1d8c21110efb5e6a21ddf56013b7797eb1b66994a615bfe4c55c6f6902b41",
+  "repository": "lean4human/L4H-20261214-162155-1467-CubePrimeFactorSumSequenceFirstTenThousand",
+  "reviewer_operation": "site-review-XO53AbVIjQjZ1AXPjvB-VTZnLOag9ZKWtnu5dHHN5bQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The cited table and the two levels of flattened lists agree on all ten thousand entries. Independent sieving and least unused selection reproduce each entry including the final 9664. The bilingual descriptions and data attribution agree with the linked material. The fixed manuscript quotes the source clause and the Lean declaration covers its domain, indexing convention and full conclusion.",
+  "source_digest": "7c1029d13ca4dc6ce14e2c685531d8a549bc96af2c8854142db4cbf5fc3621f8",
+  "target_id": "proposition"
+}
